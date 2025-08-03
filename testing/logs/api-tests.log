@@ -1,0 +1,685 @@
+2025-06-28 20:19:35.414 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-06-28 20:19:35.624 [main] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-06-28 20:19:35.628 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:19:35.629 [main] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-06-28 20:19:35.734 [main] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-06-28 20:19:38.020 [main] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-06-28 20:23:00.519 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-06-28 20:23:00.740 [main] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-06-28 20:23:00.744 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:23:00.745 [main] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-06-28 20:23:00.860 [main] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-06-28 20:23:04.893 [main] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-06-28 20:23:06.821 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:23:06.821 [main] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-06-28 20:23:06.827 [main] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-06-28 20:23:10.738 [main] INFO  com.api.testing.tests.BaseTest - Found 183 available pets
+2025-06-28 20:23:10.739 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:23:10.740 [main] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-06-28 20:23:10.740 [main] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-06-28 20:23:12.692 [main] INFO  com.api.testing.tests.BaseTest - Found 9 pending pets
+2025-06-28 20:23:12.693 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:23:12.693 [main] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-06-28 20:23:12.694 [main] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-06-28 20:29:21.061 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-06-28 20:29:21.265 [main] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-06-28 20:29:21.268 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:29:21.268 [main] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-06-28 20:29:21.377 [main] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-06-28 20:29:26.068 [main] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-06-28 20:29:30.101 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:29:30.102 [main] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-06-28 20:29:30.108 [main] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-06-28 20:29:37.460 [main] INFO  com.api.testing.tests.BaseTest - Found 185 available pets
+2025-06-28 20:29:37.461 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:29:37.462 [main] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-06-28 20:29:37.462 [main] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-06-28 20:29:42.721 [main] INFO  com.api.testing.tests.BaseTest - Found 9 pending pets
+2025-06-28 20:29:42.723 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:29:42.723 [main] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-06-28 20:29:42.724 [main] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-06-28 20:32:02.781 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-06-28 20:32:02.993 [main] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-06-28 20:32:02.997 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:32:02.998 [main] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-06-28 20:32:03.105 [main] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-06-28 20:32:06.682 [main] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-06-28 20:32:10.971 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:32:10.972 [main] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-06-28 20:32:10.978 [main] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-06-28 20:32:20.509 [main] INFO  com.api.testing.tests.BaseTest - Found 189 available pets
+2025-06-28 20:32:20.510 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:32:20.510 [main] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-06-28 20:32:20.511 [main] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-06-28 20:32:27.666 [main] INFO  com.api.testing.tests.BaseTest - Found 8 pending pets
+2025-06-28 20:32:27.669 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:32:27.669 [main] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-06-28 20:32:27.670 [main] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-06-28 20:33:23.052 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-06-28 20:33:23.273 [main] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-06-28 20:33:23.277 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:33:23.278 [main] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-06-28 20:33:23.391 [main] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-06-28 20:33:25.660 [main] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-06-28 20:33:46.451 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:33:46.452 [main] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-06-28 20:33:46.459 [main] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-06-28 20:34:44.547 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-06-28 20:34:44.747 [main] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-06-28 20:34:44.751 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:34:44.751 [main] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-06-28 20:34:44.867 [main] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-06-28 20:34:57.838 [main] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-06-28 20:35:01.478 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:35:01.478 [main] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-06-28 20:35:01.483 [main] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-06-28 20:35:18.279 [main] INFO  com.api.testing.tests.BaseTest - Found 339 available pets
+2025-06-28 20:35:18.282 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:35:18.282 [main] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-06-28 20:35:18.283 [main] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-06-28 20:35:27.108 [main] INFO  com.api.testing.tests.BaseTest - Found 2 pending pets
+2025-06-28 20:35:27.109 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:35:27.109 [main] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-06-28 20:35:27.110 [main] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-06-28 20:35:49.742 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-06-28 20:35:49.963 [main] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-06-28 20:35:49.966 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:35:49.967 [main] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-06-28 20:35:50.079 [main] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-06-28 20:35:53.122 [main] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-06-28 20:35:55.288 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:35:55.289 [main] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-06-28 20:35:55.295 [main] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-06-28 20:36:33.921 [main] INFO  com.api.testing.tests.BaseTest - Found 337 available pets
+2025-06-28 20:36:33.925 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:36:33.925 [main] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-06-28 20:36:33.927 [main] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-06-28 20:36:38.579 [main] INFO  com.api.testing.tests.BaseTest - Found 8 pending pets
+2025-06-28 20:36:38.580 [main] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-28 20:36:38.580 [main] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-06-28 20:36:38.581 [main] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-06-29 20:23:35.143 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-06-29 20:23:35.366 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-06-29 20:23:35.371 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-29 20:23:35.371 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-29 20:23:35.371 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-29 20:23:35.371 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-29 20:23:35.372 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-06-29 20:23:35.373 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-06-29 20:23:35.372 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-06-29 20:23:35.372 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-06-29 20:23:35.414 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-06-29 20:23:35.420 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-06-29 20:23:35.420 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-06-29 20:23:35.510 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-06-29 20:23:37.220 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-06-29 20:23:37.225 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 15 pending pets
+2025-06-29 20:23:37.438 [TestNG-test=Pet API Tests-2] ERROR com.api.testing.serializer.CustomSerializer - Error deserializing JSON to class: GetPetByStatusResponse[]
+com.fasterxml.jackson.databind.JsonMappingException: Numeric value (111222333111) out of range of int (-2147483648 - 2147483647)
+ at [Source: (String)"[{"id":9223372036854762631,"category":{"id":0,"name":"string"},"name":"doggie","photoUrls":["string"],"tags":[{"id":0,"name":"string"}],"status":"available"},{"id":9223372036854762638,"category":{"id":0,"name":"test"},"name":"catty","photoUrls":["string"],"tags":[{"id":0,"name":"cat"}],"status":"available"},{"id":9223372036854762639,"name":"doggie","photoUrls":["string"],"tags":[],"status":"available"},{"id":9223372036854762640,"name":"doggie","photoUrls":["string"],"tags":[],"status":"available"[truncated 27096 chars]; line: 1, column: 25597] (through reference chain: java.lang.Object[][165]->com.api.testing.models.employee.get.GetPetByStatusResponse["category"]->com.api.testing.models.employee.get.GetPetByStatusResponse$Category["id"])
+	at com.fasterxml.jackson.databind.JsonMappingException.wrapWithPath(JsonMappingException.java:402) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.JsonMappingException.wrapWithPath(JsonMappingException.java:361) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.wrapAndThrow(BeanDeserializerBase.java:1853) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:316) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.impl.MethodProperty.deserializeAndSet(MethodProperty.java:129) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:314) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:216) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:26) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:323) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4825) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3772) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3740) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.api.testing.serializer.CustomSerializer.deserialize(CustomSerializer.java:41) ~[classes/:?]
+	at com.api.testing.utils.SerializerUtils.deserializeResponse(SerializerUtils.java:9) ~[classes/:?]
+	at com.api.testing.controllers.GetEmployeeController.getPetByStatusResponse(GetPetController.java:21) ~[classes/:?]
+	at com.api.testing.tests.EmployeeApiTest.testFindPetsByStatusAvailable(PetApiTest.java:103) ~[test-classes/:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:578) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.7.1.jar:7.7.1]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.lang.Thread.run(Thread.java:1623) [?:?]
+Caused by: com.fasterxml.jackson.core.exc.InputCoercionException: Numeric value (111222333111) out of range of int (-2147483648 - 2147483647)
+ at [Source: (String)"[{"id":9223372036854762631,"category":{"id":0,"name":"string"},"name":"doggie","photoUrls":["string"],"tags":[{"id":0,"name":"string"}],"status":"available"},{"id":9223372036854762638,"category":{"id":0,"name":"test"},"name":"catty","photoUrls":["string"],"tags":[{"id":0,"name":"cat"}],"status":"available"},{"id":9223372036854762639,"name":"doggie","photoUrls":["string"],"tags":[],"status":"available"},{"id":9223372036854762640,"name":"doggie","photoUrls":["string"],"tags":[],"status":"available"[truncated 27096 chars]; line: 1, column: 25597]
+	at com.fasterxml.jackson.core.base.ParserMinimalBase._reportInputCoercion(ParserMinimalBase.java:638) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserMinimalBase.reportOverflowInt(ParserMinimalBase.java:607) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserBase.convertNumberToInt(ParserBase.java:1036) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserBase._parseIntValue(ParserBase.java:960) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserBase.getIntValue(ParserBase.java:766) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.NumberDeserializers$IntegerDeserializer.deserialize(NumberDeserializers.java:526) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.NumberDeserializers$IntegerDeserializer.deserialize(NumberDeserializers.java:506) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.impl.MethodProperty.deserializeAndSet(MethodProperty.java:129) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:314) ~[jackson-databind-2.15.2.jar:2.15.2]
+	... 27 more
+2025-06-29 20:26:17.961 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-06-29 20:26:18.178 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-06-29 20:26:18.183 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-29 20:26:18.183 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-29 20:26:18.183 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-29 20:26:18.183 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-06-29 20:26:18.184 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-06-29 20:26:18.184 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-06-29 20:26:18.184 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-06-29 20:26:18.184 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-06-29 20:26:18.224 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-06-29 20:26:18.230 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-06-29 20:26:18.230 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-06-29 20:26:18.317 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-06-29 20:26:20.047 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 17 pending pets
+2025-06-29 20:26:20.051 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-06-29 20:26:20.281 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Found 160 available pets
+2025-07-17 16:33:49.755 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 16:33:50.011 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 16:33:50.015 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:33:50.016 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:33:50.016 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:33:50.016 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:33:50.017 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 16:33:50.017 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 16:33:50.017 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 16:33:50.018 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 16:33:50.060 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 16:33:50.066 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:33:50.067 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:33:50.161 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:33:51.944 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:33:51.944 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 17 pending pets
+2025-07-17 16:33:52.159 [TestNG-test=Pet API Tests-2] ERROR com.api.testing.serializer.CustomSerializer - Error deserializing JSON to class: GetPetByStatusResponse[]
+com.fasterxml.jackson.databind.JsonMappingException: Numeric value (3101035353113816000) out of range of int (-2147483648 - 2147483647)
+ at [Source: (StringReader); line: 1, column: 18560] (through reference chain: java.lang.Object[][117]->com.api.testing.models.employee.get.GetPetByStatusResponse["tags"]->java.util.ArrayList[0]->com.api.testing.models.employee.get.GetPetByStatusResponse$Tag["id"])
+	at com.fasterxml.jackson.databind.JsonMappingException.wrapWithPath(JsonMappingException.java:402) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.JsonMappingException.wrapWithPath(JsonMappingException.java:361) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.wrapAndThrow(BeanDeserializerBase.java:1853) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:316) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.CollectionDeserializer._deserializeFromArray(CollectionDeserializer.java:359) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.CollectionDeserializer.deserialize(CollectionDeserializer.java:244) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.CollectionDeserializer.deserialize(CollectionDeserializer.java:28) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.impl.MethodProperty.deserializeAndSet(MethodProperty.java:129) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:314) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:216) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:26) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:323) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4825) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3772) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3740) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.api.testing.serializer.CustomSerializer.deserialize(CustomSerializer.java:41) ~[classes/:?]
+	at com.api.testing.utils.SerializerUtils.deserializeResponse(SerializerUtils.java:9) ~[classes/:?]
+	at com.api.testing.controllers.GetEmployeeController.getPetByStatusResponse(GetPetController.java:21) ~[classes/:?]
+	at com.api.testing.tests.EmployeeApiTest.testFindPetsByStatusAvailable(PetApiTest.java:103) ~[test-classes/:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:578) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.7.1.jar:7.7.1]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.lang.Thread.run(Thread.java:1623) [?:?]
+Caused by: com.fasterxml.jackson.core.exc.InputCoercionException: Numeric value (3101035353113816000) out of range of int (-2147483648 - 2147483647)
+ at [Source: (StringReader); line: 1, column: 18560]
+	at com.fasterxml.jackson.core.base.ParserMinimalBase._reportInputCoercion(ParserMinimalBase.java:638) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserMinimalBase.reportOverflowInt(ParserMinimalBase.java:607) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserBase.convertNumberToInt(ParserBase.java:1036) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserBase._parseIntValue(ParserBase.java:960) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserBase.getIntValue(ParserBase.java:766) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.NumberDeserializers$IntegerDeserializer.deserialize(NumberDeserializers.java:526) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.NumberDeserializers$IntegerDeserializer.deserialize(NumberDeserializers.java:506) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.impl.MethodProperty.deserializeAndSet(MethodProperty.java:129) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:314) ~[jackson-databind-2.15.2.jar:2.15.2]
+	... 30 more
+2025-07-17 16:35:14.484 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 16:35:14.722 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 16:35:14.728 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:35:14.728 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:35:14.728 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:35:14.729 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:35:14.730 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 16:35:14.730 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 16:35:14.730 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 16:35:14.730 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 16:35:14.792 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 16:35:14.802 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:35:14.802 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:35:14.901 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:35:16.671 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:35:16.862 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 20 pending pets
+2025-07-17 16:35:16.931 [TestNG-test=Pet API Tests-2] ERROR com.api.testing.serializer.CustomSerializer - Error deserializing JSON to class: GetPetByStatusResponse[]
+com.fasterxml.jackson.databind.JsonMappingException: Numeric value (31682551015888412) out of range of int (-2147483648 - 2147483647)
+ at [Source: (StringReader); line: 1, column: 22774] (through reference chain: java.lang.Object[][137]->com.api.testing.models.employee.get.GetPetByStatusResponse["category"]->com.api.testing.models.employee.get.GetPetByStatusResponse$Category["id"])
+	at com.fasterxml.jackson.databind.JsonMappingException.wrapWithPath(JsonMappingException.java:402) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.JsonMappingException.wrapWithPath(JsonMappingException.java:361) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.wrapAndThrow(BeanDeserializerBase.java:1853) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:316) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.impl.MethodProperty.deserializeAndSet(MethodProperty.java:129) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:314) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:216) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:26) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:323) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4825) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3772) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3740) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.api.testing.serializer.CustomSerializer.deserialize(CustomSerializer.java:41) ~[classes/:?]
+	at com.api.testing.utils.SerializerUtils.deserializeResponse(SerializerUtils.java:9) ~[classes/:?]
+	at com.api.testing.controllers.GetEmployeeController.getPetByStatusResponse(GetPetController.java:21) ~[classes/:?]
+	at com.api.testing.tests.EmployeeApiTest.testFindPetsByStatusAvailable(PetApiTest.java:103) ~[test-classes/:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:578) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.7.1.jar:7.7.1]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.lang.Thread.run(Thread.java:1623) [?:?]
+Caused by: com.fasterxml.jackson.core.exc.InputCoercionException: Numeric value (31682551015888412) out of range of int (-2147483648 - 2147483647)
+ at [Source: (StringReader); line: 1, column: 22774]
+	at com.fasterxml.jackson.core.base.ParserMinimalBase._reportInputCoercion(ParserMinimalBase.java:638) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserMinimalBase.reportOverflowInt(ParserMinimalBase.java:607) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserBase.convertNumberToInt(ParserBase.java:1036) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserBase._parseIntValue(ParserBase.java:960) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserBase.getIntValue(ParserBase.java:766) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.NumberDeserializers$IntegerDeserializer.deserialize(NumberDeserializers.java:526) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.NumberDeserializers$IntegerDeserializer.deserialize(NumberDeserializers.java:506) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.impl.MethodProperty.deserializeAndSet(MethodProperty.java:129) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:314) ~[jackson-databind-2.15.2.jar:2.15.2]
+	... 27 more
+2025-07-17 16:36:03.725 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 16:36:04.000 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 16:36:04.005 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:36:04.005 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:36:04.005 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:36:04.005 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:36:04.006 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 16:36:04.006 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 16:36:04.006 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 16:36:04.006 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 16:36:04.049 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 16:36:04.059 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:36:04.059 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:36:04.154 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:36:05.753 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 17 pending pets
+2025-07-17 16:36:05.757 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:36:05.972 [TestNG-test=Pet API Tests-2] ERROR com.api.testing.serializer.CustomSerializer - Error deserializing JSON to class: GetPetByStatusResponse[]
+com.fasterxml.jackson.databind.JsonMappingException: Numeric value (31682551015888412) out of range of int (-2147483648 - 2147483647)
+ at [Source: (StringReader); line: 1, column: 22844] (through reference chain: java.lang.Object[][138]->com.api.testing.models.employee.get.GetPetByStatusResponse["category"]->com.api.testing.models.employee.get.GetPetByStatusResponse$Category["id"])
+	at com.fasterxml.jackson.databind.JsonMappingException.wrapWithPath(JsonMappingException.java:402) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.JsonMappingException.wrapWithPath(JsonMappingException.java:361) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.wrapAndThrow(BeanDeserializerBase.java:1853) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:316) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.impl.MethodProperty.deserializeAndSet(MethodProperty.java:129) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:314) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:216) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:26) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:323) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4825) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3772) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3740) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.api.testing.serializer.CustomSerializer.deserialize(CustomSerializer.java:41) ~[classes/:?]
+	at com.api.testing.utils.SerializerUtils.deserializeResponse(SerializerUtils.java:9) ~[classes/:?]
+	at com.api.testing.controllers.GetEmployeeController.getPetByStatusResponse(GetPetController.java:21) ~[classes/:?]
+	at com.api.testing.tests.EmployeeApiTest.testFindPetsByStatusAvailable(PetApiTest.java:103) ~[test-classes/:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:578) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.7.1.jar:7.7.1]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.lang.Thread.run(Thread.java:1623) [?:?]
+Caused by: com.fasterxml.jackson.core.exc.InputCoercionException: Numeric value (31682551015888412) out of range of int (-2147483648 - 2147483647)
+ at [Source: (StringReader); line: 1, column: 22844]
+	at com.fasterxml.jackson.core.base.ParserMinimalBase._reportInputCoercion(ParserMinimalBase.java:638) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserMinimalBase.reportOverflowInt(ParserMinimalBase.java:607) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserBase.convertNumberToInt(ParserBase.java:1036) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserBase._parseIntValue(ParserBase.java:960) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserBase.getIntValue(ParserBase.java:766) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.NumberDeserializers$IntegerDeserializer.deserialize(NumberDeserializers.java:526) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.NumberDeserializers$IntegerDeserializer.deserialize(NumberDeserializers.java:506) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.impl.MethodProperty.deserializeAndSet(MethodProperty.java:129) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:314) ~[jackson-databind-2.15.2.jar:2.15.2]
+	... 27 more
+2025-07-17 16:37:32.452 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 16:37:32.707 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 16:37:32.711 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:37:32.711 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:37:32.711 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:37:32.711 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:37:32.713 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 16:37:32.713 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 16:37:32.713 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 16:37:32.713 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 16:37:32.764 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 16:37:32.772 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:37:32.773 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:37:32.882 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:37:34.595 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:37:34.597 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 17 pending pets
+2025-07-17 16:37:34.836 [TestNG-test=Pet API Tests-2] ERROR com.api.testing.serializer.CustomSerializer - Error deserializing JSON to class: GetPetByStatusResponse[]
+com.fasterxml.jackson.databind.JsonMappingException: Numeric value (31682551015888412) out of range of int (-2147483648 - 2147483647)
+ at [Source: (StringReader); line: 1, column: 22844] (through reference chain: java.lang.Object[][138]->com.api.testing.models.employee.get.GetPetByStatusResponse["category"]->com.api.testing.models.employee.get.GetPetByStatusResponse$Category["id"])
+	at com.fasterxml.jackson.databind.JsonMappingException.wrapWithPath(JsonMappingException.java:402) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.JsonMappingException.wrapWithPath(JsonMappingException.java:361) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.wrapAndThrow(BeanDeserializerBase.java:1853) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:316) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.impl.MethodProperty.deserializeAndSet(MethodProperty.java:129) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:314) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:216) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:26) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:323) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4825) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3772) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3740) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.api.testing.serializer.CustomSerializer.deserialize(CustomSerializer.java:41) ~[classes/:?]
+	at com.api.testing.utils.SerializerUtils.deserializeResponse(SerializerUtils.java:9) ~[classes/:?]
+	at com.api.testing.controllers.GetEmployeeController.getPetByStatusResponse(GetPetController.java:21) ~[classes/:?]
+	at com.api.testing.tests.EmployeeApiTest.testFindPetsByStatusAvailable(PetApiTest.java:103) ~[test-classes/:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:578) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.7.1.jar:7.7.1]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.7.1.jar:7.7.1]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.lang.Thread.run(Thread.java:1623) [?:?]
+Caused by: com.fasterxml.jackson.core.exc.InputCoercionException: Numeric value (31682551015888412) out of range of int (-2147483648 - 2147483647)
+ at [Source: (StringReader); line: 1, column: 22844]
+	at com.fasterxml.jackson.core.base.ParserMinimalBase._reportInputCoercion(ParserMinimalBase.java:638) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserMinimalBase.reportOverflowInt(ParserMinimalBase.java:607) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserBase.convertNumberToInt(ParserBase.java:1036) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserBase._parseIntValue(ParserBase.java:960) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.core.base.ParserBase.getIntValue(ParserBase.java:766) ~[jackson-core-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.NumberDeserializers$IntegerDeserializer.deserialize(NumberDeserializers.java:526) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.std.NumberDeserializers$IntegerDeserializer.deserialize(NumberDeserializers.java:506) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.impl.MethodProperty.deserializeAndSet(MethodProperty.java:129) ~[jackson-databind-2.15.2.jar:2.15.2]
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:314) ~[jackson-databind-2.15.2.jar:2.15.2]
+	... 27 more
+2025-07-17 16:38:36.006 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 16:38:36.251 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 16:38:36.256 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:38:36.256 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:38:36.256 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:38:36.256 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:38:36.258 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 16:38:36.258 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 16:38:36.258 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 16:38:36.258 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 16:38:36.301 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 16:38:36.307 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:38:36.307 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:38:36.412 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:38:38.196 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 17 pending pets
+2025-07-17 16:38:38.200 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:38:38.441 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Found 252 available pets
+2025-07-17 16:39:33.939 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 16:39:34.174 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 16:39:34.179 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:39:34.179 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:39:34.179 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:39:34.179 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:39:34.180 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 16:39:34.180 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 16:39:34.180 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 16:39:34.181 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 16:39:34.224 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 16:39:34.231 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:39:34.231 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:39:34.323 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:39:36.021 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 17 pending pets
+2025-07-17 16:39:36.024 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:39:36.252 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Found 252 available pets
+2025-07-17 16:39:44.540 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 16:39:44.778 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 16:39:44.786 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:39:44.786 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:39:44.786 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:39:44.786 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:39:44.788 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 16:39:44.788 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 16:39:44.788 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 16:39:44.788 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 16:39:44.836 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 16:39:44.842 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:39:44.842 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:39:44.933 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:39:46.532 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:39:46.537 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 17 pending pets
+2025-07-17 16:39:46.757 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Found 226 available pets
+2025-07-17 16:42:38.265 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 16:42:38.538 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 16:42:38.545 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:42:38.545 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:42:38.545 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:42:38.545 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:42:38.546 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 16:42:38.547 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 16:42:38.546 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 16:42:38.546 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 16:42:38.601 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 16:42:38.608 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:42:38.608 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:42:38.779 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:42:41.111 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 17 pending pets
+2025-07-17 16:42:41.119 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:42:41.329 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Found 251 available pets
+2025-07-17 16:43:24.065 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 16:43:24.324 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 16:43:24.330 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:43:24.330 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:43:24.330 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:43:24.330 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:43:24.332 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 16:43:24.332 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 16:43:24.332 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 16:43:24.332 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 16:43:24.380 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 16:43:24.387 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:43:24.387 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:43:24.493 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:43:26.141 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:43:26.347 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 20 pending pets
+2025-07-17 16:43:26.387 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Found 252 available pets
+2025-07-17 16:45:57.680 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 16:45:57.941 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 16:45:57.947 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:45:57.947 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:45:57.947 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:45:57.947 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:45:57.949 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 16:45:57.949 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 16:45:57.949 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 16:45:57.949 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 16:45:57.996 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 16:45:58.002 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:45:58.003 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:45:58.119 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:45:59.785 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:45:59.792 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 17 pending pets
+2025-07-17 16:46:00.027 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Found 227 available pets
+2025-07-17 16:46:50.722 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 16:46:50.987 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 16:46:50.992 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:46:50.992 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:46:50.992 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:46:50.992 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:46:50.994 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 16:46:50.994 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 16:46:50.994 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 16:46:50.994 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 16:46:51.041 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 16:46:51.047 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:46:51.047 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:46:51.158 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:46:52.876 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:46:52.883 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 17 pending pets
+2025-07-17 16:46:53.105 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Found 227 available pets
+2025-07-17 16:47:28.611 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 16:47:28.876 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 16:47:28.881 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:47:28.881 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:47:28.881 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:47:28.881 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:47:28.883 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 16:47:28.883 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 16:47:28.883 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 16:47:28.883 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 16:47:28.932 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 16:47:28.940 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:47:28.940 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:47:29.040 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:47:30.807 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:47:31.016 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 20 pending pets
+2025-07-17 16:47:31.038 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Found 227 available pets
+2025-07-17 16:49:26.679 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 16:49:26.918 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 16:49:26.924 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:49:26.924 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:49:26.924 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:49:26.924 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:49:26.926 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 16:49:26.926 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 16:49:26.926 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 16:49:26.926 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 16:49:26.968 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 16:49:26.978 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:49:26.978 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:49:27.083 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:49:28.889 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:49:29.118 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 20 pending pets
+2025-07-17 16:49:29.143 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Found 253 available pets
+2025-07-17 16:50:33.262 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 16:50:33.507 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 16:50:33.512 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:50:33.512 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:50:33.512 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:50:33.512 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:50:33.514 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 16:50:33.514 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 16:50:33.514 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 16:50:33.514 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 16:50:33.557 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 16:50:33.563 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:50:33.563 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:50:33.660 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:50:35.295 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:50:35.546 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 20 pending pets
+2025-07-17 16:50:35.567 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Found 255 available pets
+2025-07-17 16:51:46.398 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 16:51:46.647 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 16:51:46.652 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:51:46.652 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:51:46.652 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:51:46.652 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:51:46.654 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 16:51:46.654 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 16:51:46.654 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 16:51:46.654 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 16:51:46.700 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 16:51:46.710 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:51:46.710 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:51:46.813 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:51:48.529 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:51:48.755 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 17 pending pets
+2025-07-17 16:51:48.777 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Found 227 available pets
+2025-07-17 16:52:11.703 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 16:52:11.948 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 16:52:11.954 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:52:11.954 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:52:11.954 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:52:11.954 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:52:11.956 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 16:52:11.956 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 16:52:11.956 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 16:52:11.956 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 16:52:11.997 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 16:52:12.005 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:52:12.005 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:52:12.113 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:52:13.709 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 17 pending pets
+2025-07-17 16:52:13.713 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:52:13.927 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Found 228 available pets
+2025-07-17 16:54:25.993 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 16:54:26.259 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 16:54:26.265 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:54:26.265 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:54:26.265 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:54:26.265 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 16:54:26.266 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 16:54:26.266 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 16:54:26.266 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 16:54:26.267 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 16:54:26.312 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 16:54:26.318 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:54:26.318 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 16:54:26.426 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:54:28.118 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 16:54:28.309 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 20 pending pets
+2025-07-17 16:54:28.576 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Found 256 available pets
+2025-07-17 17:06:51.749 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 17:06:52.452 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 17:06:52.457 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 17:06:52.457 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 17:06:52.457 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 17:06:52.457 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 17:06:52.459 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 17:06:52.459 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 17:06:52.459 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 17:06:52.459 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 17:06:52.558 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 17:06:52.567 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 17:06:52.567 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 17:06:52.747 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 17:06:55.002 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 17:06:55.017 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 16 pending pets
+2025-07-17 17:06:55.242 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Found 231 available pets
+2025-07-17 17:10:07.758 [main] INFO  com.api.testing.tests.BaseTest - Setting up test suite
+2025-07-17 17:10:09.674 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Setting up test class: PetApiTest
+2025-07-17 17:10:09.709 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 17:10:09.711 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.tests.BaseTest - Testing create pet endpoint
+2025-07-17 17:10:09.738 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 17:10:09.739 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Testing find pets by available status endpoint
+2025-07-17 17:10:09.799 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 17:10:09.799 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Testing find pets by pending status endpoint
+2025-07-17 17:10:09.931 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Starting test method
+2025-07-17 17:10:09.932 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.tests.BaseTest - Testing get pet by ID endpoint
+2025-07-17 17:10:10.037 [TestNG-test=Pet API Tests-4] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/2
+2025-07-17 17:10:10.063 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 17:10:10.064 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.client.ApiClient - Making GET request to: /pet/findByStatus
+2025-07-17 17:10:12.131 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 17:10:14.644 [TestNG-test=Pet API Tests-3] INFO  com.api.testing.tests.BaseTest - Found 16 pending pets
+2025-07-17 17:10:14.653 [TestNG-test=Pet API Tests-1] INFO  com.api.testing.client.ApiClient - Making POST request to: /pet
+2025-07-17 17:10:14.847 [TestNG-test=Pet API Tests-2] INFO  com.api.testing.tests.BaseTest - Found 233 available pets
